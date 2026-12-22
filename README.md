@@ -58,4 +58,4 @@ Slicers for Region, Business Area (used as "department") and Month are on the an
 └── images/    Charts and data model diagram
 ```
 
-Full write-up: [docs/Project_Report.md](docs/Project_Report.md) · [DAX measures](docs/DAX_Measures.md)
+Full write-up: [docs/Project_Report.md](Project_Report.md) · [DAX measures](DAX_Measures.md)
