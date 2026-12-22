@@ -15,11 +15,11 @@ An interactive dashboard comparing **actual, forecast and planned** IT spend by 
 - January to August ran 55.57M under plan. September to December ran 21.59M over.
 - December is 21.52M (29%) over plan, with External Labor contributing 14.48M.
 
-![Monthly trend](images/01_monthly_trend.png)
+![Monthly trend](01_monthly_trend.png)
 
-![Variance by region](images/03_variance_by_region.png)
+![Variance by region](03_variance_by_region.png)
 
-![Variance by cost element group](images/06_variance_by_cost_group.png)
+![Variance by cost element group](06_variance_by_cost_group.png)
 
 > The images are charts recreated in Python from the data in the Power BI model. They are not screenshots of the dashboard.
 
@@ -39,7 +39,7 @@ Slicers for Region, Business Area (used as "department") and Month are on the an
 
 ## Data model
 
-![Data model](images/08_data_model.png)
+![Data model](08_data_model.png)
 
 93,729 rows, 7 business areas, 6 regions, 32 countries, 5 IT areas.
 
