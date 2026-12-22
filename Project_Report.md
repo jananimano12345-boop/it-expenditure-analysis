@@ -19,17 +19,17 @@ Preparation steps:
 - Left missing amounts blank rather than replacing them with zero. Sums ignore blanks.
 - Built a `Month` table, related one-to-many to `Spend`.
 
-![Data model](../images/08_data_model.png)
+![Data model](08_data_model.png)
 
 ## 3. Exploratory analysis
 
 Spend is concentrated in the USA (732.39M of 866.41M). Labor is the largest cost element group (455.48M), followed by depreciation and amortisation (198.29M) and hardware and software (162.60M).
 
-![Top sub groups](../images/07_top_sub_groups.png)
+![Top sub groups](07_top_sub_groups.png)
 
-![Monthly trend](../images/01_monthly_trend.png)
+![Monthly trend](01_monthly_trend.png)
 
-![Cumulative](../images/02_cumulative.png)
+![Cumulative](02_cumulative.png)
 
 ## 4. Analytical methods
 
@@ -47,13 +47,13 @@ Spend is concentrated in the USA (732.39M of 866.41M). Labor is the largest cost
 | Plan | 900.40M |
 | Actual vs plan | -33.99M (-3.77%) |
 
-![Region](../images/03_variance_by_region.png)
+![Region](03_variance_by_region.png)
 
-![Business area](../images/04_variance_by_business_area.png)
+![Business area](04_variance_by_business_area.png)
 
-![IT area](../images/05_variance_by_it_area.png)
+![IT area](05_variance_by_it_area.png)
 
-![Cost group](../images/06_variance_by_cost_group.png)
+![Cost group](06_variance_by_cost_group.png)
 
 - **Regions:** the USA is 38.54M under plan and Europe 7.07M over. Germany (3.08M), the UK (2.82M) and Spain (2.67M) are the top over-spending countries.
 - **IT areas:** Functional has the largest underspend (24.76M). Infrastructure is 8.20M over.
